@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * Slack / Github = k9326 / olli-k9326
 * Versionumero X.Y.Z
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
 
