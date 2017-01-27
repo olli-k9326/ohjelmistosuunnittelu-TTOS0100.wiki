@@ -2,7 +2,7 @@
 
 Keksi näitä lisää!
 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
+![](http://www.williammalone.com/articles/create-html5-canvas-javascript-game-character/images/character-color.png)
 
 * Matti Mallikas
 * Tieto- ja viestintä tekniikan opiskelija 
