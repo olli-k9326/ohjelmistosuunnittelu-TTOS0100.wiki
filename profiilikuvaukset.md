@@ -34,3 +34,19 @@ opiskelija
 ### Välineet ja vehkeet:
 
 Perusläppäri.
+
+# Profiili 3
+
+![](http://www.clipartkid.com/images/360/exercise-101-how-to-get-in-shape-the-healthy-eating-guide-AWQNaj-clipart.png)
+
+* Ossi Ohjaaja
+* Opinnäytetyön ohjaaja 
+* Työskentelee koululla opettajan roolissa ja pit
+
+### Ryhmä/segmentti:
+
+opiskelija
+
+### Välineet ja vehkeet:
+
+Perusläppäri.
