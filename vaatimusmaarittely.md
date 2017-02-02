@@ -3,7 +3,7 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina](ankkuri)
+* [Asiakastarina](#jotain-diipaa)
 * [Sidosryhmät ja profiilikuvaukset](profiilikuvaukset)
 * [Sidosryhmäkuva](sidosryhmäkuva)
 * [Asiakaspolku](asiakaspolku)
