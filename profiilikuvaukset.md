@@ -21,7 +21,7 @@ Kotona tehokas pöytäkone, kannettava kolme näyttöä eli kaikki olennaiset.
 
 Keksi näitä lisää!
 
-![](http://www.clipartkid.com/images/360/exercise-101-how-to-get-in-shape-the-healthy-eating-guide-AWQNaj-clipart.png)
+![](http://www.williammalone.com/articles/create-html5-canvas-javascript-game-character/images/character-color.png)
 
 * Veikko Vallaton
 * Logistiikka alan opiskelija 
@@ -37,15 +37,16 @@ Perusläppäri.
 
 # Profiili 3
 
-![](http://www.clipartkid.com/images/360/exercise-101-how-to-get-in-shape-the-healthy-eating-guide-AWQNaj-clipart.png)
+![](http://www.williammalone.com/articles/create-html5-canvas-javascript-game-character/images/character-color.png)
 
 * Ossi Ohjaaja
 * Opinnäytetyön ohjaaja 
-* Työskentelee koululla opettajan roolissa ja pit
+* Työskentelee Ammattikorkeakoulussa IT-alan opettajana. Ohjaajaa ei voisi vähempää kiinnostaa oppilaan ohjaus, 
+mutta on saanut roolin hoitaakseen, koska nakki napsahti.
 
 ### Ryhmä/segmentti:
 
-opiskelija
+Ohjaaja
 
 ### Välineet ja vehkeet:
 
