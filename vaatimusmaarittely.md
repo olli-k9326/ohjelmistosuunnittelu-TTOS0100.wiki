@@ -3,7 +3,7 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina](## Johdatus)
+* [Asiakastarina](ankkuri)
 * [Sidosryhmät ja profiilikuvaukset](profiilikuvaukset)
 * [Sidosryhmäkuva](sidosryhmäkuva)
 * [Asiakaspolku](asiakaspolku)
@@ -22,7 +22,7 @@
 Tilanne kuvaus opiskelija näkökulmasta:
 Opiskelija lähettää ensin opinnäytetyönsä koulutusvastaavalle ja tämä mahdollisesti hyväksyy aiheen.
 Tämän jälkeen opiskelijalle/opinnäytetyölle määritellään Ohjaaja 1 ja Ohjaaja 2. Opinnäytetyötä kehitetään versioon 0.99 kunnes tehdään sen arviointi. Opinnäytetyöstä tehdään viisi arviontia: Opiskelija tekee yhden, vertaisopiskelija, ohjaaja 1, ohjaaja 2 ja mahdollinen toimeksiantaja. 
-
+[ankkuri](#jotain-diipaa)
 
 ### Palvelukuvaus
 
