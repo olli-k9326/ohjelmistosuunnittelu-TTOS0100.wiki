@@ -51,3 +51,33 @@ Ohjaaja
 ### Välineet ja vehkeet:
 
 Perusläppäri.
+
+# Profiili 4
+
+![](http://www.williammalone.com/articles/create-html5-canvas-javascript-game-character/images/character-color.png)
+
+* Ossi Työmies
+* Opinnäytetyön tilaaja 
+*
+### Ryhmä/segmentti:
+
+
+
+### Välineet ja vehkeet:
+
+Perusläppäri.
+
+# Profiili 5
+
+![](http://www.williammalone.com/articles/create-html5-canvas-javascript-game-character/images/character-color.png)
+
+* Petri Lusmuilija
+* Vertaisopiskelija 
+* 
+### Ryhmä/segmentti:
+
+Opiskelija
+
+### Välineet ja vehkeet:
+
+Perusläppäri.
