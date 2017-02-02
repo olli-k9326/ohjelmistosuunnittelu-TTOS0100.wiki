@@ -3,9 +3,9 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina](#link)
-* [Sidosryhmät ja profiilikuvaukset](profiilikuvaukset)
-* [Sidosryhmäkuva](sidosryhmäkuva)
+* [Asiakastarina]()
+* [Sidosryhmät ja profiilikuvaukset](#sidosjaprof)
+* [Sidosryhmäkuva](#sidosryhmäkuva)
 * [Asiakaspolku](asiakaspolku)
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
@@ -33,7 +33,7 @@ qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? 
 
-### <a name="link">Vaatimusmäärittelytyön tilaaja</a>
+### Vaatimusmäärittelytyön tilaaja
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 
@@ -51,7 +51,7 @@ qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+## <a name="sidosjaprof"></a>Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
