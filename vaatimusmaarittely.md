@@ -5,8 +5,8 @@
 
 * [Asiakastarina]()
 * [Sidosryhmät ja profiilikuvaukset](#sidosjaprof)
-* [Sidosryhmäkuva](#sidosryhmäkuva)
-* [Asiakaspolku](asiakaspolku)
+* [Sidosryhmäkuva](#Sidosryhmäkuva)
+* [Asiakaspolku](#asiakaspolku)
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
@@ -61,7 +61,7 @@ qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-## Sidosryhmäkuva (Stakeholder map)
+## Sidosryhmäkuva (Stakeholder map) <a name="Sidosryhmäkuva"></a>
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
@@ -73,7 +73,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
-## Asiakaspolku (Customer Journey)
+## Asiakaspolku (Customer Journey) <a name="asiakaspolku"></a>
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
