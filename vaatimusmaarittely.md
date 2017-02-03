@@ -43,7 +43,6 @@ Tämän jälkeen opiskelijalle/opinnäytetyölle määritellään Ohjaaja 1 ja O
 ## <a name="sidosjaprof"></a>Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 
-
 # Profiili 1
 
 Keksi näitä lisää!
