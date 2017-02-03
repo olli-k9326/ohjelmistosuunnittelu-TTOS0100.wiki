@@ -7,11 +7,11 @@
 * [Sidosryhmät ja profiilikuvaukset](#sidosjaprof)
 * [Sidosryhmäkuva](#Sidosryhmäkuva)
 * [Asiakaspolku](#asiakaspolku)
-* [Yleinen käyttötapaus]()
+* [Yleinen käyttötapaus](käyttötapaukset)
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
+* [Tärkeimmät ominaisuudet](ominaisuudet)
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
 * [Testaus ja laadunvarmistus]()
@@ -151,7 +151,10 @@ Perusläppäri.
 
 
 
-## Yleiset käyttötapaukset (General Use Cases)
+## Yleiset käyttötapaukset (General Use Cases) <a name="käyttötapaukset"></a>
+
+[Use Case1](usecase1)
+[Use Case1](usecase1)
 
 
 
@@ -223,18 +226,17 @@ Perusläppäri.
 
 
 
-## Tärkeimmät tunnistetut ominaisuudet (Features)
-
+## Tärkeimmät tunnistetut ominaisuudet (Features) <a name="ominaisuudet"></a>
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| [Ominaisuus 1](ominaisuus1) | | |
+| [Ominaisuus 2](ominaisuus2) | | |
+| [Ominaisuus 3](ominaisuus3) | | |
+| [Ominaisuus 4]() | | |
+| [Ominaisuus 5]() | | |
+| [Ominaisuus 6]() | | |
+| [Ominaisuus 7]() | | |
 
 
 
