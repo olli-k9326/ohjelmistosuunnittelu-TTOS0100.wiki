@@ -27,7 +27,7 @@
 
 ### Vaatimusmäärittelytyön tilaaja
 
-
+Karo
 
 ### Vaatimusmäärittelyn toimittaja
 
