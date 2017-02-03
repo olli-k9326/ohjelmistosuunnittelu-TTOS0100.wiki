@@ -19,23 +19,26 @@
 
 ## Johdatus
 
-Tilanne kuvaus opiskelija näkökulmasta:
-Opiskelija lähettää ensin opinnäytetyönsä koulutusvastaavalle ja tämä mahdollisesti hyväksyy aiheen.
-Tämän jälkeen opiskelijalle/opinnäytetyölle määritellään Ohjaaja 1 ja Ohjaaja 2. Opinnäytetyötä kehitetään versioon 0.99 kunnes tehdään sen arviointi. Opinnäytetyöstä tehdään viisi arviontia: Opiskelija tekee yhden, vertaisopiskelija, ohjaaja 1, ohjaaja 2 ja mahdollinen toimeksiantaja. 
+
 
 ### Palvelukuvaus
 
 
+
 ### Vaatimusmäärittelytyön tilaaja
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
+
 
 ### Vaatimusmäärittelyn toimittaja
 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Olli Nikkonen
 
 ## Asiakastarina
 
+Tilanne kuvaus opiskelija näkökulmasta:
+Opiskelijalla on neljäs opintovuosi käynnissä ja hänen olisi aika tehdä opinnäytetyö. Opiskelija on aikasemmin ollut harjoittelussa yrityksessä X ja on sopinut yrityksen kanssa opinnäytetyön tekemisestä yritykselle.
+Opiskelija lähettää ensin opinnäytetyönsä koulutusvastaavalle ja tämä mahdollisesti hyväksyy aiheen.
+Tämän jälkeen opiskelijalle/opinnäytetyölle määritellään Ohjaaja 1 ja Ohjaaja 2. Opinnäytetyötä kehitetään versioon 0.99 kunnes tehdään sen arviointi. Opinnäytetyöstä tehdään viisi arviontia: Opiskelija tekee yhden, vertaisopiskelija, ohjaaja 1, ohjaaja 2 ja mahdollinen toimeksiantaja. 
 
 ## <a name="sidosjaprof"></a>Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
