@@ -5,7 +5,7 @@
 
 * [Asiakastarina]()
 * [Sidosryhmät ja profiilikuvaukset](#sidosjaprof)
-* [Sidosryhmäkuva](#Sidosryhmäkuva)
+* [Sidosryhmäkuva](#sidosryhmäkuva)
 * [Asiakaspolku](#asiakaspolku)
 * [Yleinen käyttötapaus](#käyttötapaukset)
 * [Yleiset toiminnalliset vaatimukset]()
@@ -126,7 +126,7 @@ Opiskelija
 
 Perusläppäri.
 
-## Sidosryhmäkuva (Stakeholder map) <a name="Sidosryhmäkuva"></a>
+## Sidosryhmäkuva (Stakeholder map) <a name="sidosryhmäkuva"></a>
 
 ![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/sidosryhma2.png)
 
