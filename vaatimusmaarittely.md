@@ -153,8 +153,8 @@ Perusläppäri.
 
 ## Yleiset käyttötapaukset (General Use Cases) <a name="käyttötapaukset"></a>
 
-[Use Case1](usecase1)
-[Use Case1](usecase1)
+[Use Case1](usecase1) <br>
+[Use Case2](usecase2)
 
 
 
