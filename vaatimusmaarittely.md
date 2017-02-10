@@ -55,6 +55,7 @@ Keksi näitä lisää!
 * Tieto- ja viestintä tekniikan opiskelija 
 * Opiskelee neljättä vuotta tieto- ja viestintätekniikkaa ja on aloittamassa opinnäytetyön tekemisen. On ollut aikaisemmin yrityksessä työharjoittelussa ja keksinyt yhdessä työnantajan kanssa sopivan harjoitustyön aiheen. Harrastaa vapaa-ajallaan peli-ohjelmointia ja muuta.
 
+Arvo: Ura, kehitys
 
 ### Ryhmä/segmentti:
 
