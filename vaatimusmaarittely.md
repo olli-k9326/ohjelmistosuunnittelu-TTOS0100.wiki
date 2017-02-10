@@ -31,7 +31,7 @@ Karo
 
 ### Vaatimusmäärittelyn toimittaja
 
-Olli Nikkonen
+
 
 ## Asiakastarina
 
