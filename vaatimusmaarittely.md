@@ -89,7 +89,7 @@ Perusläppäri.
 
 * Ossi Ohjaaja
 * Opinnäytetyön ohjaaja 
-* Työskentelee Ammattikorkeakoulussa IT-alan opettajana. Ohjaajaa ei voisi vähempää kiinnostaa oppilaan ohjaus, 
+* Työskentelee ammattikorkeakoulussa IT-alan opettajana. Ohjaajaa ei voisi vähempää kiinnostaa oppilaan ohjaus, 
 mutta on saanut roolin hoitaakseen, koska nakki napsahti.
 
 ### Ryhmä/segmentti:
@@ -104,6 +104,22 @@ Perusläppäri.
 
 ![](http://www.williammalone.com/articles/create-html5-canvas-javascript-game-character/images/character-color.png)
 
+* Pessi Sikanen
+* Opinnäytetyön ohjaaja 
+* Työskentelee ammattikorkeakoulussa matematiikan opettajana. On todella kiinnostunut oppilaiden ohjauksesta, erityisesti virheistä nalkuttaminen on hänelle lempipuuhaa.
+
+### Ryhmä/segmentti:
+
+
+
+### Välineet ja vehkeet:
+
+Perusläppäri.
+
+# Profiili 5
+
+![](http://www.williammalone.com/articles/create-html5-canvas-javascript-game-character/images/character-color.png)
+
 * Ossi Työmies
 * Opinnäytetyön tilaaja 
 *
@@ -114,7 +130,7 @@ Perusläppäri.
 
 Perusläppäri.
 
-# Profiili 5
+# Profiili 6
 
 ![](http://www.williammalone.com/articles/create-html5-canvas-javascript-game-character/images/character-color.png)
 
