@@ -69,7 +69,7 @@ Kotona tehokas pöytäkone, kannettava kolme näyttöä eli kaikki olennaiset.
 
 Keksi näitä lisää!
 
-![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/1462057875-800px.png)
+<img src="https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/1462057875-800px.png" width="400"/>
 
 * Veikko Vallaton
 * Logistiikka alan opiskelija 
@@ -85,7 +85,7 @@ Perusläppäri.
 
 # Profiili 3
 
-![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/johnny-automatic-tough-guy-800px.png)
+<img src="https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/johnny-automatic-tough-guy-800px.png" width="200"/>
 
 * Ossi Ohjaaja
 * Opinnäytetyön ohjaaja 
@@ -102,7 +102,7 @@ Perusläppäri.
 
 # Profiili 4
 
-![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/female-head-800px.png)
+<img src="https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/female-head-800px.png" width=200"/>
 
 * Maija Sikanen
 * Opinnäytetyön ohjaaja 
@@ -118,7 +118,7 @@ Perusläppäri.
 
 # Profiili 5
 
-![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/Anonymous-man-head-800px.png)
+<img src="https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/Anonymous-man-head-800px.png width=200"/>
 
 * Ossi Työmies
 * Opinnäytetyön tilaaja 
@@ -132,7 +132,7 @@ Perusläppäri.
 
 # Profiili 6
 
-![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/woman-head-with-flower-800px.png)
+<img src="https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/woman-head-with-flower-800px.png width=200"/>
 
 * Heli Helinäkeiju
 * Vertaisopiskelija 
