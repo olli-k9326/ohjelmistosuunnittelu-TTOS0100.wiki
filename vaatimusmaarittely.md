@@ -118,7 +118,7 @@ Perusläppäri.
 
 # Profiili 5
 
-<img src="https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/Anonymous-man-head-800px.png width=200"/>
+<img src="https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/Anonymous-man-head-800px.png width="200"/>
 
 * Ossi Työmies
 * Opinnäytetyön tilaaja 
@@ -132,7 +132,7 @@ Perusläppäri.
 
 # Profiili 6
 
-<img src="https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/woman-head-with-flower-800px.png width=200"/>
+<img src="https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/woman-head-with-flower-800px.png width="200"/>
 
 * Heli Helinäkeiju
 * Vertaisopiskelija 
