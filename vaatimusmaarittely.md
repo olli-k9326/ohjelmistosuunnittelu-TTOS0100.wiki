@@ -147,7 +147,7 @@ Perusläppäri.
 
 ## Sidosryhmäkuva (Stakeholder map) <a name="sidosryhmäkuva"></a>
 
-![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/sidosryhma2.png)
+![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/sidosryhma3.png)
 
 ## Asiakaspolku (Customer Journey) <a name="asiakaspolku"></a>
 
