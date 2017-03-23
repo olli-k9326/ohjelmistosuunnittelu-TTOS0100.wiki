@@ -49,7 +49,7 @@ Tavoitteena poistaa nykyisessä prosessissa tarvittavat paperit.
 
 Keksi näitä lisää!
 
-![](http://www.williammalone.com/articles/create-html5-canvas-javascript-game-character/images/character-color.png)
+![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/rejon-Rejon-s-Head-800px.png)
 
 * Matti Mallikas
 * Tieto- ja viestintä tekniikan opiskelija 
@@ -69,7 +69,7 @@ Kotona tehokas pöytäkone, kannettava kolme näyttöä eli kaikki olennaiset.
 
 Keksi näitä lisää!
 
-![](http://www.williammalone.com/articles/create-html5-canvas-javascript-game-character/images/character-color.png)
+![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/1462057875-800px.png)
 
 * Veikko Vallaton
 * Logistiikka alan opiskelija 
@@ -85,7 +85,7 @@ Perusläppäri.
 
 # Profiili 3
 
-![](http://www.williammalone.com/articles/create-html5-canvas-javascript-game-character/images/character-color.png)
+![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/johnny-automatic-tough-guy-800px.png)
 
 * Ossi Ohjaaja
 * Opinnäytetyön ohjaaja 
@@ -102,9 +102,9 @@ Perusläppäri.
 
 # Profiili 4
 
-![](http://www.williammalone.com/articles/create-html5-canvas-javascript-game-character/images/character-color.png)
+![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/female-head-800px.png)
 
-* Pessi Sikanen
+* Maija Sikanen
 * Opinnäytetyön ohjaaja 
 * Työskentelee ammattikorkeakoulussa matematiikan opettajana. On todella kiinnostunut oppilaiden ohjauksesta, erityisesti virheistä nalkuttaminen on hänelle lempipuuhaa.
 
@@ -118,7 +118,7 @@ Perusläppäri.
 
 # Profiili 5
 
-![](http://www.williammalone.com/articles/create-html5-canvas-javascript-game-character/images/character-color.png)
+![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/Anonymous-man-head-800px.png)
 
 * Ossi Työmies
 * Opinnäytetyön tilaaja 
@@ -132,9 +132,9 @@ Perusläppäri.
 
 # Profiili 6
 
-![](http://www.williammalone.com/articles/create-html5-canvas-javascript-game-character/images/character-color.png)
+![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/woman-head-with-flower-800px.png)
 
-* Petri Lusmuilija
+* Heli Helinäkeiju
 * Vertaisopiskelija 
 * 
 ### Ryhmä/segmentti:
@@ -143,7 +143,7 @@ Opiskelija
 
 ### Välineet ja vehkeet:
 
-Perusläppäri.
+Läppäri.
 
 ## Sidosryhmäkuva (Stakeholder map) <a name="sidosryhmäkuva"></a>
 
