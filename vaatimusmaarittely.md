@@ -49,7 +49,7 @@ Tavoitteena poistaa nykyisessä prosessissa tarvittavat paperit.
 
 Keksi näitä lisää!
 
-![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/rejon-Rejon-s-Head-800px.png width="100")
+<img src="https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/rejon-Rejon-s-Head-800px.png" width="100"/>
 
 * Matti Mallikas
 * Tieto- ja viestintä tekniikan opiskelija 
