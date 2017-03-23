@@ -152,7 +152,7 @@ Läppäri.
 ## Asiakaspolku (Customer Journey) <a name="asiakaspolku"></a>
 
 
-![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/asiakaspolku.png)
+![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/asiakaspolku2.png)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
