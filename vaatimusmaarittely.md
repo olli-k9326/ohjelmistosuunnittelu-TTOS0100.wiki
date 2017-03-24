@@ -207,23 +207,7 @@ Läppäri.
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 
 
-### Käytettävyys
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-
 ## Palvelu MockUp-prototyyppi
-
-
-
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features) <a name="ominaisuudet"></a>
@@ -233,10 +217,6 @@ Läppäri.
 | [Ominaisuus 1](ominaisuus1) | | |
 | [Ominaisuus 2](ominaisuus2) | | |
 | [Ominaisuus 3](ominaisuus3) | | |
-| [Ominaisuus 4]() | | |
-| [Ominaisuus 5]() | | |
-| [Ominaisuus 6]() | | |
-| [Ominaisuus 7]() | | |
 
 
 
