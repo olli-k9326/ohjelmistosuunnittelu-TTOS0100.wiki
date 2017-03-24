@@ -155,39 +155,27 @@ Läppäri.
 <img src="https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/asiakaspolku2.png" width="1600"/>
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
-
 ## Yleiset käyttötapaukset (General Use Cases) <a name="käyttötapaukset"></a>
 
 [Use Case1](usecase1) <br>
 [Use Case2](usecase2)
 
 
-
-
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
+| REQ002 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
+| REQ003 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
+| REQ004 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
+| REQ005 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
+| REQ006 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
+| REQ007 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
+| REQ008 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
+| REQ009 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
+| REQ010 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -201,15 +189,12 @@ Läppäri.
 |:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
 | REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
 
 ### Luotettavuus?
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
 
 
@@ -220,10 +205,7 @@ Läppäri.
 |:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+
 
 ### Käytettävyys
 
