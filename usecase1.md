@@ -56,9 +56,11 @@ Järjestelmä lähettää tiedotteen valinnasta eteenpäin vasta puolen tunnin k
 
 Opiskelijan opinnäytetyö on hyväksytty arviointia varten ja tästä lähetetään tieto sidosryhmille. Jos opinnäytetyötä ei hyväksytty, opiskelija voi lukea kirjoitetun palautteen järjestelmästä
 
-##
+## Käyttötiheys
 
-Muut vaatimukset 	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
+Vaikea arvioida
+
+### Muut vaatimukset 	
 v1 Opinnäytetyön koko ei saa olla yli 10 MB
 v2 Järjestelmässä ilmoitus toisille osapuolille lähtee vasta 30 minuuttia käyttäjän päätöksen jälkeen
 
