@@ -10,8 +10,6 @@ Koulutuspäälliköllä voi olla toisinaan todella tukkoinen kalenteri ja aika e
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
 * [Use Case 1](Use-Case-1)
 
 ### Mahdolliset käyttäjätarinat (User Storys)
