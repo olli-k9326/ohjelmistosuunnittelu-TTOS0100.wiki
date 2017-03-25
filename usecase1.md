@@ -62,5 +62,6 @@ Vaikea arvioida
 
 ### Muut vaatimukset 	
 v1 Opinnäytetyön koko ei saa olla yli 10 MB
+
 v2 Järjestelmässä ilmoitus toisille osapuolille lähtee vasta 30 minuuttia käyttäjän päätöksen jälkeen
 
