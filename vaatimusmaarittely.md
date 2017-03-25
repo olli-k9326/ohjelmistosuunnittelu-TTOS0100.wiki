@@ -220,7 +220,7 @@ Läppäri.
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
 | [Ominaisuus 1](ominaisuus1) | | |
-| [Ominaisuus 2](ominaisuus2) | | |
+| [Ominaisuus 2](Ominaisuus-2) | | |
 | [Ominaisuus 3](ominaisuus3) | | |
 
 
