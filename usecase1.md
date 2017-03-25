@@ -8,7 +8,7 @@ mahdollisesti hyväksyvät työn arviointiin
 
 ![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/usecase1.png?raw=true)
 
-###Laatija	Olli Nikkonen
+### Laatija	Olli Nikkonen
 
   * 25.3.2017
   * Opinnäytetyön arviointiprosessi.
