@@ -1,21 +1,20 @@
-# Opinnäytetyö palaute-ominaisuus
+# Opinnäytetyön arviointi-ominaisuus
 
 * Ominaisuuden vastuuhenkilö: Olli Nikkonen
 * Ehdotus
 
 ### Kuvaus
 
-Kun opiskelija lataa opinäytetyönsä järjestelmään, hän voi pyytää ohjaajilta palautetta työn sen hetkisestä tilasta. Jos opiskelija kokee opinnäytetyönsä olevan täysin valmis, hän voi pyytää opinnäytetyönsä arviointiin. 
+Kun opinnäytetyö on hyväksytty arviointiin, se arvioidaan käytten opinnäytetyöarviointityökalun arviointi-ominaisuutta. Arviointiin osallistuvat ohjaaja 1, ohjaaja 2, vertainen, opinnäytetyön tilaaja ja opiskelija itsearvioinnin muodossa. Järjestelmästä lähtee sähköpostiviestit kaikille osapuolille, kun opinnäytetyön voi arvioida ja viesteissä on linkit arviointilomakkeisiin, jotka ovat eri osapuolille erilaiset.
 
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-* [Use Case 1](Use-Case-1)
+* [Use Case 2](Use-Case-2)
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Nyt on tullut saatua tämäkin opinnäytetyö siihen pisteeseen, että se varmaankin hyväksytään arviointiin. Painanpas lähetä nappia.  
-Matti Mallikas, opiskelija_
+* _Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum _
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
