@@ -1,45 +1,34 @@
-# Ominaisuus XXXXXXX
+# Opinnäytetyö palaute-ominaisuus
 
-* Ominaisuuden vastuuhenkilö: Olli Nikko
+* Ominaisuuden vastuuhenkilö: Olli Nikkonen
 * Ehdotus
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Kun opiskelija lataa opinäytetyönsä järjestelmään, hän voi pyytää ohjaajilta palautetta työn sen hetkisestä tilasta. Jos opiskelija kokee opinnäytetyönsä olevan täysin valmis, hän voi pyytää opinnäytetyönsä arviointiin. 
 
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-
+* [Use Case 1](Use-Case-1)
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* _Nyt on tullut saatua tämäkin opinnäytetyö siihen pisteeseen, että se varmaankin hyväksytään arviointiin. Painanpas lähetä nappia.  
+Matti Mallikas, opiskelija_
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/ruletti.png)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä voi poistua arvonnasta tallettamasta arvonnan tuloksia.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
-
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Arvonnan tulee kestää alle 2 sekuntia
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
@@ -58,7 +47,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Odottaa päätöstä | - |
 
 
 
