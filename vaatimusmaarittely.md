@@ -222,6 +222,7 @@ Läppäri.
 | [Ominaisuus 1](ominaisuus1) | | |
 | [Ominaisuus 2](Ominaisuus-2) | | |
 | [Ominaisuus 3](ominaisuus3) | | |
+| [Ominaisuus 4](Ominaisuus-4) | | |
 
 
 # Testauksen vaatimukset (Testing requirements)
