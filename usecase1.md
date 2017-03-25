@@ -1,6 +1,7 @@
 ## Opinnäytetyön hyväksyminen arviointiin
 
 Yleiskuvaus	
+
 Opiskelija palauttaa opinnäytetyön järjestelmään ja ohjaajat antavat siitä palautetta ja
 mahdollisesti hyväksyvät työn arviointiin
 
