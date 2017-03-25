@@ -62,7 +62,6 @@ Opiskeijan opinnäytetyö on arvioitu ja lopullinen arviointi tapahtuu arviointi
 Vaikea arvioida
 
 ### Muut vaatimukset 	
-v1 Opinnäytetyön koko ei saa olla yli 10 MB
+v1 Arvioinnilla on määräaika, jonka ylittyessä arvioinnin tekemättä jättänyt henkilö saa automaattisen muistutuksen ja opinnäytetyön ohjaajille tulee tästä viesti.
 
-v2 Järjestelmässä ilmoitus toisille osapuolille lähtee vasta 30 minuuttia käyttäjän päätöksen jälkeen
 
