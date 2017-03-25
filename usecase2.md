@@ -6,7 +6,7 @@ mahdollisesti hyväksyvät työn arviointiin
 
 ## Kuva
 
-![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/usecase1.png?raw=true)
+![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/usecase2.png)
 
 ### Laatija	Olli Nikkonen
 
