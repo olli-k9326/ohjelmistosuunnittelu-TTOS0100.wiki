@@ -157,8 +157,8 @@ Läppäri.
 
 ## Yleiset käyttötapaukset (General Use Cases) <a name="käyttötapaukset"></a>
 
-[Use Case1]("Use Case 1") <br>
-[Use Case2]("Use Case 2")
+[Use Case1]('Use Case 1') <br>
+[Use Case2]('Use Case 2')
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
