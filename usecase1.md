@@ -1,38 +1,42 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+## Opinnäytetyön hyväksyminen arviointiin
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Yleiskuvaus	
+Opiskelija palauttaa opinnäytetyön järjestelmään ja ohjaajat antavat siitä palautetta ja
+mahdollisesti hyväksyvät työn arviointiin
 
 ## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/usecase1.png?raw=true)
 
-Alkuperäinen lähde: wikipedia.org
+###Laatija	Olli Nikkonen
 
-###Laatija	Kirjataan laatijan nimi.
-
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 25.3.2017
+  * Opinnäytetyön arviointiprosessi.
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit	
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1	Opiskelija      Kaikki oikeudet
+  * rooli 2	Ohjaaja 1	Kaikki oikeudet
+  * rooli 3	Ohjaaja 2       Kaikki oikeudet
 
-### Esitiedot/ehdot	
+### Esitiedot
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+  * Opiskelijalla ja ohjaajilla on tunnukset järjestelmään  ja opinnäytetyötä on työstetty pidemmän aikaa ja opiskelija on aikaisemmin pyytänyt ohjaajilta palautetta järjestelmän kautta. 
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
+  * 1	Ohjaajan palautteen anto
+  * 2   Opiskelija kirjautuu järjestelmään
+  * 3   Opiskelija lähettää opinnäytetyön palveluun
+  * 4   Opiskelija lähettää ilmoituksen valmiista opinnäytetyöstä
+  * 5   Ohjaaja 1 ja 2 kirjoittaa palautteen opinnäytetyöstä
+  * 6.A   Molemmat hyväksyvät opinnäytetyön v.0.99
+  * 7.A   Opinnäytetyö valmis arvioitavaksi
+  * 6.B   Jompikumpi ei hyväksy
+  * 7.B   Palautteen anto opiskelijalle
+			
 (P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
+  * 4	
   * 5	
 
 ### Poikkeukset
