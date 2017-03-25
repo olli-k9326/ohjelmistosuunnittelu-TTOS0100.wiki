@@ -1,8 +1,8 @@
-## Opinnäytetyön hyväksyminen arviointiin
+## Opinnäytetyön arviointi
 
 Yleiskuvaus	
-Opiskelija palauttaa opinnäytetyön järjestelmään ja ohjaajat antavat siitä palautetta ja
-mahdollisesti hyväksyvät työn arviointiin
+
+Opinnäytetyön arviointiin hyväksymisen jälkeen opinnäytetyön arvioi kaksi työhön nimettyä ohjaajaa, vertaisopiskelija ja opinnäytetyön tilaaja. Tämän lisäksi opiskelija täyttää itsearviontilomakkeen.
 
 ## Kuva
 
@@ -15,30 +15,31 @@ mahdollisesti hyväksyvät työn arviointiin
 	
 ### Käyttäjäroolit	
 
-  * rooli 1	Opiskelija      Kaikki oikeudet
-  * rooli 2	Ohjaaja 1	Kaikki oikeudet
-  * rooli 3	Ohjaaja 2       Kaikki oikeudet
+  * rooli 1	Opiskelija             lukuoikeudet
+  * rooli 2	Ohjaaja 1	       lukuoikeudet
+  * rooli 3	Ohjaaja 2              lukuoikeudet
+  * rooli 4	Opinnäytetyön tilaaja  lukuoikeudet
+  * rooli 5	Vertaisopiskelija      lukuoikeudet
+
 
 ### Esitiedot
 
-  * Opiskelijalla ja ohjaajilla on tunnukset järjestelmään  ja opinnäytetyötä on työstetty pidemmän aikaa ja opiskelija on aikaisemmin pyytänyt ohjaajilta palautetta järjestelmän kautta. 
+  * Opiskelija on ladannut opinnäytetyönsä opinnäytearviointijärjestelmään ja pyytänyt ohjaajilta hyväksyntää arviointiin. 
 
 ### Käyttötapauksen kuvaus
 
-  * 1   Opiskelija kirjautuu järjestelmään
-  * 2   Opiskelija lähettää opinnäytetyön palveluun
-  * 3   Opiskelija lähettää ilmoituksen valmiista opinnäytetyöstä
-  * 4   Ohjaaja 1 ja 2 kirjoittaa palautteen opinnäytetyöstä
-  * 5.1   Molemmat hyväksyvät opinnäytetyön v0.99 => v1.0
-  * 6.1   Opinnäytetyö valmis arvioitavaksi
-  * 5.2	Jompikumpi ohjaaja ei hyväksy opinnäytetyötä arvioitavaksi
-  * 6.2	Palautteen anto opiskelijalle
+  * 1   Ohjaaja kirjautuu järjestelmään
+  * 2   Ohjaaja hyväksyy opinnäytetyön arvioitavaksi
+  * 3.1   Ohjaaja 1, ohjaaja 2, opiskelija, vertaisopiskelija ja opinnäytetyön tilaaja saavat sähköpostitse ilmoituksen arvioitavasta opinnäytetyöstä.
+  * 3.2   Sähköpostiviesti sisältää linkin opinnäytetyöhön sekä linkin arviointilomakkeseen.
+  * 4   Kaikki osapuolet arvioivat opinnäytetyön
+  * 5   Opinnäytetyö käsitellään arviointipalaverissa   
  			
 (P1)
-  * 2.1 Opiskelijan opinnäytetyön uploadaaminen epäonnistuu.
+  *   3.3 Sähköposti ei saavu osapuolelle
 
 (P2)
-  * 5.1 Ohjaaja vanhingossa hylkää opinnäytetyön hyväksymisen sijasta tai päinvastoin.
+  *   4.1 Arviointilomakkeen palatus ei onnistu, serveriin ei saa yhteyttä.
 
 
 
@@ -46,15 +47,15 @@ mahdollisesti hyväksyvät työn arviointiin
  
    * P1	
 
-Järjestelmä ilmoittaa ponnahdusikkunan kautta uploadauksen epäonnistuneen
+Järjestelmä odottaa vastausta kahden viikon sisään ja lähettää muistutusviestin ajan ylittyessä. Tai järjestelmä ilmoittaa ohjaajille vastauksen uupumisesta.
 
   * P2	
 
-Järjestelmä lähettää tiedotteen valinnasta eteenpäin vasta puolen tunnin kuluttua opinnäytetyöpäätöksestä, jona aikana ohjaaja voi korjata virheellisen valinnan.	
+Järjestelmä ilmoittaa lomakkeessa, että arviointia ei voi lähettää ja pyytää ottamaan yhteyttä oppilaitoksen henkilökuntaan. Kirjoitetun arvioinnnin voi tallettaa arvoijan kiintolevylle.
 
 ### Lopputulos	
 
-Opiskelijan opinnäytetyö on hyväksytty arviointia varten ja tästä lähetetään tieto sidosryhmille. Jos opinnäytetyötä ei hyväksytty, opiskelija voi lukea kirjoitetun palautteen järjestelmästä
+Opiskeijan opinnäytetyö on arvioitu ja lopullinen arviointi tapahtuu arviointipalaverissa, jonka tulos talletetaan arviointijärjestelmään.
 
 ## Käyttötiheys
 
