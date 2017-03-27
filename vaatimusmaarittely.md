@@ -160,6 +160,9 @@ Läppäri.
 [Use Case1](Use-Case-1) <br>
 [Use Case2](Use-Case-2)
 
+## Sekvenssikaavio
+
+![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/sekvenssikaavio.png)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
