@@ -12,10 +12,6 @@ Kun opinnäytetyö on hyväksytty arviointiin, se arvioidaan käytten opinnäyte
 
 * [Use Case 2](Use-Case-2)
 
-### Mahdolliset käyttäjätarinat (User Storys)
-
-* _Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum _
-
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
 ![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/arviointiOminaisuusMockUp.PNG)
