@@ -14,7 +14,7 @@ Kun opiskelija lataa opinäytetyönsä järjestelmään, hän voi pyytää ohjaa
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Nyt on tullut saatua tämäkin opinnäytetyö siihen pisteeseen, että se varmaankin hyväksytään arviointiin. Painanpas lähetä nappia.  
+* _Olisikohan tämä opinnäytetyö täydellinen, eli viitonen? Voisin kysyä ohjaajalta palautetta, niin voin varmistaa sen vitosen, ennen kuin opinnäytetyö viedään arviointiin.  
 Matti Mallikas, opiskelija_
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
@@ -24,11 +24,10 @@ Matti Mallikas, opiskelija_
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä voi poistua arvonnasta tallettamasta arvonnan tuloksia.
+* Ohjaajan tulee antaa palaute kahden viikon sisään, kun opiskelija on lähettänyt pyynnön
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Arvonnan tulee kestää alle 2 sekuntia
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
