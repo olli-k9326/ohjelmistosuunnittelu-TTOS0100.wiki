@@ -222,9 +222,7 @@ Läppäri.
 | :-: | :-: | :-: |
 | [Opinnäytetyö palaute-ominaisuus](Opinnäytetyö-palaute--ominaisuus) | | |
 | [Opinnäytetyön arviointi-ominaisuus](Opinnäytetyön arviointi-ominaisuus) | | |
-| [Ominaisuus 3](ominaisuus3) | | |
-| [Ominaisuus 4](Ominaisuus-4) | | |
-
+| [Ohjaajien ja vertaisarvioijan arvonta -ominaisuus](Ohjaajien ja vertaisarvioijan arvonta ominaisuus) | | |
 
 # Testauksen vaatimukset (Testing requirements)
 
