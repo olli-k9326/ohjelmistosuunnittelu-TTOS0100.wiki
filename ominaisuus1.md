@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Kun opiskelija lataa opinäytetyönsä järjestelmään, hän voi pyytää ohjaajilta palautetta työn sen hetkisestä tilasta ilman, että sitä viedään arviointiin. Jos opiskelija kokee opinnäytetyönsä olevan täysin valmis, hän voi pyytää opinnäytetyönsä arviointiin käyttäen arvointi-ominaisuutta, joka on ominaisuutena hyvin samanlainen
+Kun opiskelija lataa opinäytetyönsä järjestelmään, hän voi pyytää ohjaajilta palautetta työn sen hetkisestä tilasta ilman, että sitä viedään arviointiin. Jos opiskelija kokee opinnäytetyönsä olevan täysin valmis, hän voi pyytää opinnäytetyönsä arviointiin käyttäen arvointi-ominaisuutta.
 
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
