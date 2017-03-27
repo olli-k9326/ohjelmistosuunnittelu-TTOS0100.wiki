@@ -214,6 +214,7 @@ Läppäri.
 
 ## Palvelu MockUp-prototyyppi
 
+[MockUp-prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF9hZWlFbU1LMnJJbGNtUE9zME9uVFFBeUQ2OUd3dE5xUg==)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features) <a name="ominaisuudet"></a>
 
