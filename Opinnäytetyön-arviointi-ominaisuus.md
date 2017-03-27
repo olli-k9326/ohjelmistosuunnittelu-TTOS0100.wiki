@@ -23,11 +23,11 @@ Kun opinnäytetyö on hyväksytty arviointiin, se arvioidaan käytten opinnäyte
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä voi poistua arvonnasta tallettamasta arvonnan tuloksia.
+* Opinnäytetyön arviointilomake tulee täyttää kahden viikon sisään sen luomisesta.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Arvonnan tulee kestää alle 2 sekuntia
+* Arviointilomakkeiden linkkien id:n tulee olla vaikeasti arvattavia.
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
