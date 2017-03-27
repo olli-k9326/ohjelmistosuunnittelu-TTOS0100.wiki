@@ -18,7 +18,7 @@ Kun opinnäytetyö on hyväksytty arviointiin, se arvioidaan käytten opinnäyte
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/ruletti.png)
+![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/arviointiOminaisuusMockUp.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
