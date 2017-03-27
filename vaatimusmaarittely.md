@@ -220,8 +220,8 @@ Läppäri.
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus 1](ominaisuus1) | | |
-| [Ominaisuus 2](Ominaisuus-2) | | |
+| [Opinnäytetyö palaute-ominaisuus](Opinnäytetyö-palaute--ominaisuus) | | |
+| [Opinnäytetyön arviointi-ominaisuus](Opinnäytetyön arviointi-ominaisuus) | | |
 | [Ominaisuus 3](ominaisuus3) | | |
 | [Ominaisuus 4](Ominaisuus-4) | | |
 
