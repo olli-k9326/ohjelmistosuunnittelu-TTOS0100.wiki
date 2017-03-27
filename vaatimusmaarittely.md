@@ -169,9 +169,9 @@ Läppäri.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
+| REQ001 | Käyttäjä voi poistua ohjaajien arvonnasta tallettamasta arvonnan tuloksia.| Käytettävyys | Olli Nikkonen | 
+| REQ002 | Ohjaajan tulee antaa palaute opinnäytetyöstä kahden viikon sisään, kun opiskelija on lähettänyt pyynnön | Yleinen | Olli Nikkonen | 
+| REQ003 | Opinnäytetyön arviointilomake tulee täyttää kahden viikon sisään sen luomisesta. | Yleinen | Olli Nikkonen | 
 | REQ004 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
 | REQ005 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
 | REQ006 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
@@ -196,7 +196,7 @@ Läppäri.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Ohjaajien arvonnan tulee kestää alle 2 sekuntia| Suorituskyky | Olli Nikkonen| 
 | REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
 
 ### Luotettavuus?
