@@ -33,6 +33,7 @@ Ennen testiä on ennakkoon luotu opiskelijan, vertaisopiskelijan ja kahden ohjaa
 | ---------- | -------------- |
 | 1. Hyväksy ohjaajantestitilillä opiskelijan opinnäytetyö arvioitavaksi| Järjestelmä lähettää sähköpostiviestit vaadituille henkilöille|
 | 2. Tarkista testihenkilöiden sähköpostitilit | Jokaisella tilillä on järjestelmästä lähetetty sähköpostiviesti oikealla sisällöllä|
+| 3. Toistetaan 5 kertaa ||
 
 ### Huomioitava testin aikana
 
