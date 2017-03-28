@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1
+### Testitapaus ID  : TCID3
 
   * Testitapauksen suunnittelija: Olli Nikkonen
   * Testitapauksen hyväksyjä: -
@@ -10,41 +10,39 @@
 
 ### Testin kuvaus
 
-Testataan kestääkö opinnäytetön arviointilomakkeen lähetys alle 5 sekuntia.
+Testataan Ohjaajien arvonta-ominaisuutta
 
 ### Testin tavoite
 
-Tavoitteena saada lähetettyä opinnäytetyön arviointilomake 5 sekunnissa järjestelmään JAMKin verkon ulkopuolelta.
+Koulutusvastaavan suorittaman Ohjaajien ja vertaisarvioijan arvonnan suoritusaika pyritään pitämään alle 2 sekunnissa
 
 ### Linkit
 
-  * Vaatimus: [REG0017](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/vaatimusmaarittely#suorituskyky-performance) Arvioinnin lähettämisen tulee kestää alle 5 sekuntia  
-  * Käyttötapaus: [Use Case 2](Use-Case-2)
-  * Ominaisuus: [Opinnäytetyön arviointi ominaisuus](Opinnäytetyön-arviointi-ominaisuus)
+  * Vaatimus: [REQ0016](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/vaatimusmaarittely#suorituskyky-performance) Arvioinnin lähettämisen tulee kestää alle 5 sekuntia 
+  * Ominaisuus: [Ohjaajien ja vertaisarvioijan arvonta -ominaisuus](Ohjaajien-ja-vertaisarvioijan-arvonta-ominaisuus)
 
 ### Alkutilanne (Pre-state): 
 
-Ennen testiä on ennakkoon luotu opiskelijan ja ohjaajat testitilit ja testiopinnäytetyö. Testiohjaajan tilillä on hyväksytty opinnäytetyö
+Koulutusvastaavan, ohjaajien ja opiskelijoiden testitilit on laadittu. Ohjaajia on 20 kpl ja opiskelijoita 20 kpl.
 
 ### Testiaskeleet (Test Steps)
 
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-| 1. Täytä opinnäytetyöarviointilomake ja lähetä | Arviointilomake alkaa siirtymään palvelimelle|
-| 2. Mittaa lomakkeen siirtymiseen kuluva aika| < 5 sekuntia |
+| 1. Kirjaudu järjestelmään koulutusvastaavan testitunnuksilla | Kirjautuminen onnistui |
+| 2. Arvo arvontaikkunassa uusi ohjaaja 1, ohjaaja 2 ja vertaisopiskelija ja mittaa aika | kesto < 2 sekuntia |
+| 3. Kirjaudu ulos järjestelmästä | Uloskirjautuminen onnistui |
+| 4. Toista 20 kertaa | |
 
-### Huomioitava testin aikana
-
- * *Huomioi:* Testiä ei tehdä yhteydellä, jonka lähetysnopeus on alle 256 KB/s
 
 ### Testin lopputilanne (End-State)
 
-Jokainen mitattu aika oli alle 5 sekuntia
+Jokainen mitattu aika oli alle 2 sekuntia
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Lomakkeen lataamiseen meni aikaa < 5 sekuntia
+PASS Arvonnan suorittamiseen mennyt aika < 2 sekuntia
 
-FAIL Lomakkeen lataamiseen meni aikaa > 5 sekuntia
+FAIL Arvonnan suorittamiseen mennyt aika > 2 sekuntia
 
