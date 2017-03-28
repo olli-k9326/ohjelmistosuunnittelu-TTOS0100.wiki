@@ -33,6 +33,7 @@ Ennen testiä on ennakkoon luotu opiskelijan ja ohjaajat testitilit ja testiopin
 | ---------- | -------------- |
 | 1. Täytä opinnäytetyöarviointilomake ja lähetä | Arviointilomake alkaa siirtymään palvelimelle|
 | 2. Mittaa lomakkeen siirtymiseen kuluva aika| < 5 sekuntia |
+| 3. Toistetaan 20 kertaa ||
 
 ### Huomioitava testin aikana
 
