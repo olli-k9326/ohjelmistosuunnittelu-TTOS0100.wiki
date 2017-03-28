@@ -10,68 +10,41 @@
 
 ### Testin kuvaus
 
-Testataan kestääkö opinnäytetön lähetys alle 5 sekuntia.
+Testataan kestääkö opinnäytetön arviointilomakkeen lähetys alle 5 sekuntia.
 
 ### Testin tavoite
 
-Tavoitteena saada lähetettyä 10 MB:n opinnäytetyö 5 sekunnissa järjestelmään JAMKin verkossa.
+Tavoitteena saada lähetettyä opinnäytetyön arviointilomake 5 sekunnissa järjestelmään JAMKin verkon ulkopuolelta.
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Vaatimus: [REG0017](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/vaatimusmaarittely#suorituskyky-performance) Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
+  * Käyttötapaus: [Use Case 2](Use-Case-2)
+  * Ominaisuus: [Opinnäytetyön arviointi ominaisuus](Opinnäytetyön-arviointi-ominaisuus)
 
 ### Alkutilanne (Pre-state): 
 
-esim 1: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
-
-esim 2: Palvelu saavutettavissa, puhelinumero asetettu kosteushälytykseen
+Ennen testiä on ennakkoon luotu opiskelijan ja ohjaajat testitilit ja testiopinnäytetyö. Testiohjaajantilillä on hyväksytty opinnäytetyö
 
 ### Testiaskeleet (Test Steps)
 
-esim 1:
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-| 1. Aseta palvelun kuormitus | Kuormitus muuttuu asetetuksi |
-| 2. Mittaa kirjaantumiseen kuluva aika | |
-| 3. Kirjaudu ulos palvelusta | Palvelusta uloskirjautuminen onnistuu |
-
-esim 2:
-
-| Testiaskel | Odotettu tulos |
-| ---------- | -------------- |
-| 1. Aseta kosteuden hälytysraja 50%:iin | Hälytysraja muuttuu näytöllä |
-| 2. Nosta kosteus yli 50%:in | Järjestelmä lähettää hälytyksen käyttäjälle |
-| 3. Laske kosteus alle 50%:in | Järjesteläm lähettää hälytyksen peruutuksen |
-
+| 1. Täytä opinnäytetyöarviointilomake ja lähetä | Arviointilomake alkaa siirtymään palvelimelle|
+| 2. Mittaa lomakkeen siirtymiseen kuluva aika| < 5 sekuntia |
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* Testiä ei tehdä yhteydellä, jonka lähetysnopeus on alle 256 KB/s
 
 ### Testin lopputilanne (End-State)
 
-esim 1:
- - Jokainen kirjaantuminen onnistui
-
-esim 2:
- - Järjestelmässä ei ole päällä kosteushälytystä
+Jokainen mitattu aika oli alle 5 sekuntia
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-esim 1:
+PASS Lomakkeen lataamiseen meni aikaa < 5 sekuntia
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
+FAIL Lomakkeen lataamiseen meni aikaa > 5 sekuntia
 
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
-
-esim 2:
-
-PASS: hälytysrajan pystyi asettamaan ja hälytys lähetettiin määriteltyyn numeroon rajan ylittyessä
-
-FAIL: hälytystä ei lähetetty
