@@ -14,7 +14,7 @@ Koulutuspäälliköllä voi olla toisinaan todella tukkoinen kalenteri ja aika e
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Työtehtäviä minulla pisaa yllin kyllin, on vedettävä oppitunteja ja samalla hoidettava koulutusvastaavan virkaa, joten nipistän aikaa aina kun voin._
+* _Työtä minulla pisaa yllin kyllin, on vedettävä lehtorin ja koulutusvastaavan virkaa samanaikaisesti, joten nipistän aikaa aina kun voin._
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
