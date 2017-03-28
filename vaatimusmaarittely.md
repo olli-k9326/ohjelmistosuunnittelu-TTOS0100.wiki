@@ -233,11 +233,11 @@ Läppäri.
 
 | Testitapaus| Linkki | Muuta |
 |:-:|:-:|:-:|
-| Testitapaus1 | [Testitapaus 1](Testitapaus-1) | | 
-| Testitapaus2 | [Testitapaus 2](Testitapaus-2) | | 
-| Testitapaus3 | [Testitapaus 3](Testitapaus-3) | | 
-| Testitapaus4 | [Testitapaus 4](Testitapaus-4) | | 
-| Testitapaus5 | [Testitapaus 5](Testitapaus-5) | | 
+| Testataan kestääkö opinnäytetön arviointilomakkeen lähetys alle 5 sekuntia.| [Testitapaus 1](Testitapaus-1) | | 
+| Testataan lähettääkö järjestelmä automaattisesti sähköpostiviestit ohjaajan hyväksyessä opinnäytetyön arviointiin. | [Testitapaus 2](Testitapaus-2) | | 
+| Testataan Ohjaajien arvonta-ominaisuutta | [Testitapaus 3](Testitapaus-3) | | 
+| Testataan miten järjestelmä kestää useita samanaikaisia käyttäjiä | [Testitapaus 4](Testitapaus-4) | | 
+| Testataan kuinka helppoa opinnäytearvointityökalusovellusta on käyttää. | [Testitapaus 5](Testitapaus-5) | | 
 
 
 
