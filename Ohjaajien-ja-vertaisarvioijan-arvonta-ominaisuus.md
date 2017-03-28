@@ -5,7 +5,7 @@
 
 ### Kuvaus
 
-Koulutuspäälliköllä voi olla toisinaan todella tukkoinen kalenteri ja aika ei aina riitä sopivien ohjaajien haarukointiin, joten arvonnalla se sujuu nopeasti. Samalla tulee hoidettua vertaisarvioijan hankinta. MockUp-kaavio on mukaelma tuplapotista, mutta sen voi tarvittaessa vaihtaa hillitympään versioon.
+Koulutuspäälliköllä voi olla toisinaan todella tukkoinen kalenteri ja aika ei aina riitä sopivien ohjaajien haarukointiin, joten arvonnalla se sujuu nopeasti. Samalla tulee hoidettua vertaisarvioijan hankinta. MockUp-kaavio on mukaelma tuplapotista, mutta ulkoasusta voidaan tehdä tarvittaessa hillitympi.
 
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
