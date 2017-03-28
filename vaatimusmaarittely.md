@@ -73,7 +73,7 @@ Keksi näitä lisää!
 * Logistiikka alan opiskelija 
 * Opiskelee 5 vuotta ammattikorkeakoulussa ja on saanut kurssit niukin naukin läpi. On paljon toimintaa opiskeluelämän ulkopuolella, lapset ja kiinnostavaa harrastustoimintaa. 
 
-Arvo: Vapaa-aika, ystävät, viihde
+Arvo: Vapaa-aika, ystävät, perhe
 
 ### Ryhmä/segmentti:
 
