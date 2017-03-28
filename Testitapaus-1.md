@@ -24,7 +24,7 @@ Tavoitteena saada lähetettyä opinnäytetyön arviointilomake 5 sekunnissa jär
 
 ### Alkutilanne (Pre-state): 
 
-Ennen testiä on ennakkoon luotu opiskelijan ja ohjaajat testitilit ja testiopinnäytetyö. Testiohjaajantilillä on hyväksytty opinnäytetyö
+Ennen testiä on ennakkoon luotu opiskelijan ja ohjaajat testitilit ja testiopinnäytetyö. Testiohjaajan tilillä on hyväksytty opinnäytetyö
 
 ### Testiaskeleet (Test Steps)
 
