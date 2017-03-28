@@ -75,6 +75,8 @@ Keksi näitä lisää!
 * Logistiikka alan opiskelija 
 * Opiskelee 5 vuotta ammattikorkeakoulussa ja on saanut kurssit niukin naukin läpi. On paljon toimintaa opiskeluelämän ulkopuolella, lapset ja kiinnostavaa harrastustoimintaa. 
 
+Arvo: Vapaa-aika, ystävät, viihde
+
 ### Ryhmä/segmentti:
 
 opiskelija
@@ -92,9 +94,11 @@ Perusläppäri.
 * Työskentelee ammattikorkeakoulussa IT-alan opettajana. Ohjaajaa ei voisi vähempää kiinnostaa oppilaan ohjaus, 
 mutta on saanut roolin hoitaakseen, koska nakki napsahti.
 
+Arvo: Työnteko, sivistys
+
 ### Ryhmä/segmentti:
 
-Ohjaaja
+Opettaja/Ohjaaja
 
 ### Välineet ja vehkeet:
 
@@ -106,11 +110,13 @@ Perusläppäri.
 
 * Maija Sikanen
 * Opinnäytetyön ohjaaja 
-* Työskentelee ammattikorkeakoulussa matematiikan opettajana. On todella kiinnostunut oppilaiden ohjauksesta, erityisesti virheistä nalkuttaminen on hänelle lempipuuhaa.
+* Työskentelee ammattikorkeakoulussa matematiikan opettajana. On todella kiinnostunut oppilaiden ohjauksesta, erityisesti pienimuotoinen vinoilu virheistä on hänelle lempipuuhaa.
+
+Arvo: Sivistys, perhe
 
 ### Ryhmä/segmentti:
 
-
+Opettaja/Ohjaaja
 
 ### Välineet ja vehkeet:
 
@@ -122,9 +128,13 @@ Perusläppäri.
 
 * Ossi Työmies
 * Opinnäytetyön tilaaja 
-*
+* Toimii aloittelevan Daisy-pelitalon toimitusjohtajana. On itsekin käynyt JAMK:ssa aikoinaan suorittamassa insinöörin tutkinnon.
+
+Arvot: Ura, kehitys, raha
+
 ### Ryhmä/segmentti:
 
+Työelämä
 
 ### Välineet ja vehkeet:
 
@@ -136,7 +146,10 @@ Perusläppäri.
 
 * Heli Helinäkeiju
 * Vertaisopiskelija 
-* 
+* Opiskelee Ohjelmistotekniikan-koulutusohjelmassa viimeistä vuotta. 
+
+Arvo: Ura, ystävät
+
 ### Ryhmä/segmentti:
 
 Opiskelija
@@ -245,7 +258,4 @@ Läppäri.
 
 | ID | Lähde | Kuvaus | Linkki | 
 |:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-
-
+| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely |
