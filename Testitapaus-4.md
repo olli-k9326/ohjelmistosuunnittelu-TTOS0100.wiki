@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID3
+### Testitapaus ID  : TCID4
 
   * Testitapauksen suunnittelija: Olli Nikkonen
   * Testitapauksen hyväksyjä: -
@@ -10,39 +10,51 @@
 
 ### Testin kuvaus
 
-Testataan Ohjaajien arvonta-ominaisuutta
+Testataan miten järjestelmä kestää useita samanaikaisia käyttäjiä
 
 ### Testin tavoite
 
-Koulutusvastaavan suorittaman Ohjaajien ja vertaisarvioijan arvonnan suoritusaika pyritään pitämään alle 2 sekunnissa
+Järjestelmän tulee toimia vakaasti ruuhkahuipussakin
 
 ### Linkit
 
-  * Vaatimus: [REQ0016](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/vaatimusmaarittely#suorituskyky-performance) Arvioinnin lähettämisen tulee kestää alle 5 sekuntia 
+  * Vaatimus: [REQ0018](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/vaatimusmaarittely#luotettavuus) Järjestelmän tulee toimia vakaasti ruuhkahuipussakin
   * Ominaisuus: [Ohjaajien ja vertaisarvioijan arvonta -ominaisuus](Ohjaajien-ja-vertaisarvioijan-arvonta-ominaisuus)
 
 ### Alkutilanne (Pre-state): 
 
-Koulutusvastaavan, ohjaajien ja opiskelijoiden testitilit on laadittu. Ohjaajia on 20 kpl ja opiskelijoita 20 kpl.
+Koulutusvastaavan, ohjaajien ja opiskelijoiden testitilit on laadittu. Ohjaajia on 100 kpl ja opiskelijoita 100 kpl. On laadittu testauksen suorittava järjestelmä.
 
 ### Testiaskeleet (Test Steps)
 
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-| 1. Kirjaudu järjestelmään koulutusvastaavan testitunnuksilla | Kirjautuminen onnistui |
-| 2. Arvo arvontaikkunassa uusi ohjaaja 1, ohjaaja 2 ja vertaisopiskelija ja mittaa aika | kesto < 2 sekuntia |
-| 3. Kirjaudu ulos järjestelmästä | Uloskirjautuminen onnistui |
-| 4. Toista 20 kertaa | |
+| 1. Laita testijärjestelmä pyörimään | |
+| 2. Kirjaudu testikäyttäjällä järjestelmään| Kirjautumisen kesto < 5 sekuntia |
+| 3. Testaa opinnäytetyöarvion lähetys| Aika < 5 sekuntia|
+| 4. Testaa viestin lähetys| Aika < 5 sekuntia|
+| 5. Kirjaudu ulos| Aika < 5 sekuntia |
+| 6. Toista 20 kertaa | |
 
 
 ### Testin lopputilanne (End-State)
 
-Jokainen mitattu aika oli alle 2 sekuntia
+Järjestelmä toimii normaalisti ilman erityisiä viiveitä.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Arvonnan suorittamiseen mennyt aika < 2 sekuntia
+PASS
+| Toiminto | Aika |
+| -------- | ---- |
+| opinnäytetyöarvion lähetys | < 5 sek |
+| viestin lähetys | < 5 sek |
+| Uloskirjautuminen | < 5 sek |
 
-FAIL Arvonnan suorittamiseen mennyt aika > 2 sekuntia
+FAIL 
+| Toiminto | Aika |
+| -------- | ---- |
+| opinnäytetyöarvion lähetys | > 5 sek |
+| viestin lähetys | > 5 sek |
+| Uloskirjautuminen | > 5 sek |
 
