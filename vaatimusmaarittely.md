@@ -3,19 +3,17 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina]()
+* [Asiakastarina](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/vaatimusmaarittely#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#sidosjaprof)
 * [Sidosryhmäkuva](#sidosryhmäkuva)
 * [Asiakaspolku](#asiakaspolku)
 * [Yleinen käyttötapaus](#käyttötapaukset)
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
+* [Yleiset toiminnalliset vaatimukset](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
+* [Yleiset ei-toiminnalliset vaatimukset](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
+* [Palvelu MockUp](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/vaatimusmaarittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](#ominaisuudet)
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Testaus ja laadunvarmistus](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/vaatimusmaarittely#testauksen-vaatimukset-testing-requirements)
+* [Lähteet](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/vaatimusmaarittely#dokumentit-standardit-ja-l%C3%A4hteet)
 
 ## Johdatus
 
