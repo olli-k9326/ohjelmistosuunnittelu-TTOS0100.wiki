@@ -10,41 +10,41 @@
 
 ### Testin kuvaus
 
-Testataan kestääkö opinnäytetön arviointilomakkeen lähetys alle 5 sekuntia.
+Testataan lähettääkö järjestelmä automaattisesti sähköpostiviestit ohjaajan hyväksyessä opinnäytetyön arviointiin.
 
 ### Testin tavoite
 
-Tavoitteena saada lähetettyä opinnäytetyön arviointilomake 5 sekunnissa järjestelmään JAMKin verkon ulkopuolelta.
+Tavoitteena on saada järjestelmä automaattisesti lähettämään sähköpostiviestit sen jälkeen, kun ohjaaja hyväksyy opinnäytetyön arviointiin. Viestin tulee saada ohjaaja 1, ohjaaja 2, opiskelija, vertaisopiskelija ja tilaaja.
 
 ### Linkit
 
-  * Vaatimus: [REG0017](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/vaatimusmaarittely#suorituskyky-performance) Arvioinnin lähettämisen tulee kestää alle 5 sekuntia  
+  * Vaatimus: [REG004](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/vaatimusmaarittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements) Arvioinnin lähettämisen tulee kestää alle 5 sekuntia  
   * Käyttötapaus: [Use Case 2](Use-Case-2)
   * Ominaisuus: [Opinnäytetyön arviointi ominaisuus](Opinnäytetyön-arviointi-ominaisuus)
 
 ### Alkutilanne (Pre-state): 
 
-Ennen testiä on ennakkoon luotu opiskelijan ja ohjaajat testitilit ja testiopinnäytetyö. Testiohjaajantilillä on hyväksytty opinnäytetyö
+Ennen testiä on ennakkoon luotu opiskelijan, vertaisopiskelijan ja kahden ohjaajan testitilit ja testiopinnäytetyö. Myöskin työnantajan testisähköpostiosoite on luotu. Testiohjaajan tilillä on hyväksymistä odottava opinnäytetyö
 
 ### Testiaskeleet (Test Steps)
 
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-| 1. Täytä opinnäytetyöarviointilomake ja lähetä | Arviointilomake alkaa siirtymään palvelimelle|
-| 2. Mittaa lomakkeen siirtymiseen kuluva aika| < 5 sekuntia |
+| 1. Hyväksy ohjaajantestitilillä opiskelijan opinnäytetyö arvioitavaksi| Järjestelmä lähettää sähköpostiviestit vaadituille henkilöille|
+| 2. Tarkista testihenkilöiden sähköpostitilit | Jokaisella tilillä on järjestelmästä lähetetty sähköpostiviesti oikealla sisällöllä|
 
 ### Huomioitava testin aikana
 
- * *Huomioi:* Testiä ei tehdä yhteydellä, jonka lähetysnopeus on alle 256 KB/s
+ * *Huomioi:* Tilaajan sähköposti tulee olla ulkopuoliselta palveluntarjoajalta.
 
 ### Testin lopputilanne (End-State)
 
-Jokainen mitattu aika oli alle 5 sekuntia
+ohjaaja 1, ohjaaja 2, opiskelija, vertaisopiskelija ja tilaaja ovat saaneet sähköpostiviestin, jossa on linkki arviointilomakkeeseen
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Lomakkeen lataamiseen meni aikaa < 5 sekuntia
+PASS ohjaaja 1, ohjaaja 2, opiskelija, vertaisopiskelija ja tilaaja ovat saaneet sähköpostiviestin, jossa on linkki arviointilomakkeeseen
 
-FAIL Lomakkeen lataamiseen meni aikaa > 5 sekuntia
+FAIL ohjaaja 1, ohjaaja 2, opiskelija, vertaisopiskelija tai tilaaja ei ole saanut sähköpostiviestiä, jossa on linkki arviointilomakkeeseen
 
