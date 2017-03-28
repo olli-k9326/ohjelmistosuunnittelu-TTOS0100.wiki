@@ -176,9 +176,9 @@ Läppäri.
 | REQ005 | Opiskelijalla tulee olla valittuna vertaisarvioija ennen kuin opinnäytetyötä pyydetään arviointiin| Yleinen | Olli Nikkonen | 
 | REQ006 | Opiskelijan tulee saada Ohjaaja 1 palautetta koska vain halutessaan | Yleinen | Olli Nikkonen | 
 | REQ007 | Jos kaksi opiskelijaa tekee opinnäytetyötä, sille tehdään kaiken kaikkiaan vain kuusi arviota | Yleinen | Olli Nikkonen | 
-| REQ008 | Opiskelija tai ohjaaja voi halutessaan ladata opinnäytetyön järjestelmästä | Mikä osa-alue | Olli Nikkonen | 
-| REQ009 | Vaatimus | Mikä osa-alue | Olli Nikkonen | 
-| REQ010 | Vaatimus | Mikä osa-alue | Olli Nikkonen | 
+| REQ008 | Opiskelija tai ohjaaja voi halutessaan ladata opinnäytetyön järjestelmästä | Yleinen| Olli Nikkonen | 
+| REQ009 | Opiskelijalta vaaditaan kuittaus arviointityökalun käyttöohjeiden lukemisesta | Yleinen | Olli Nikkonen | 
+| REQ010 | Koulutusvastaavalle voi ehdottaa opinnäytetyötä viikon välein | Yleinen | Olli Nikkonen | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -189,30 +189,30 @@ Läppäri.
 | REQ002 | Opinnäytetyö tulee olla talletettuna pdf-formaatissa| Yleinen | Olli Nikkonen | 
 | REQ003 | Jos arviointilomaketta ei ole täytetty määräaikaan mennessä, siitä lähetetään nuhtelu sähköpostitse. | Yleinen | Olli Nikkonen |
 | REQ004 | Sovelluksen tulee olla helppokäyttöinen | Käytettävyys| Olli Nikkonen |
-| REQ005 | O | Yleinen | Olli Nikkonen |
+| REQ005 | Arviointityökalun tulisi sisältää kattavat ohjeet palvelun käytöstä| Yleinen | Olli Nikkonen |
 
 ### Suorituskyky? (Performance)
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Ohjaajien arvonnan tulee kestää alle 2 sekuntia| Suorituskyky | Olli Nikkonen| 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ001 | Ohjaajien arvonnan tulee kestää alle 2 sekuntia| Suorituskyky | Olli Nikkonen | 
+| REQ002 | Arvioinnin lähettämisen tulee kestää alle 5 sekuntia | Suorituskyky | Olli Nikkonen| 
 
 ### Luotettavuus?
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ001 | Järjestelmän tulee toimia vakaasti ruuhkahuipussakin| Luotettavuus | Olli Nikkonen | 
 
 ### Tietoturva?
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Sovelluksen tulee käyttää salattua yhteyttä | Tietoturva | Olli Nikkonen | 
-| REQ00x | Opinnäytetyön ja arviointilomakkeen URL:ssa oleva id-tunnisteen tulee olla vaikeasti arvattava| Tietoturva | Olli Nikkonen | 
+| REQ001 | Sovelluksen tulee käyttää salattua yhteyttä | Tietoturva | Olli Nikkonen | 
+| REQ002 | Opinnäytetyön ja arviointilomakkeen URL:ssa oleva id-tunnisteen tulee olla vaikeasti arvattava| Tietoturva | Olli Nikkonen | 
 
 
 ## Palvelu MockUp-prototyyppi
