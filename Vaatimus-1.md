@@ -1,27 +1,20 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TCID1
 
-  * Testitapauksen suunnittelija: NarsuMan
-  * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Testitapauksen suunnittelija: Olli Nikkonen
+  * Testitapauksen hyväksyjä: -
+  * Luontipvm : 28.03.2017
 
 ### Päivityshistoria
 
-* versio 1.2 - 30.03.2016 - Tarhytti - testiaskeleet-kappale muutettu taulukkomuotoon & esimerkkejä lisätty
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+* versio 0.1 - 28.03.2017 - Olli Nikkonen - testitapaus luotu
 
 ### Testin kuvaus
 
-esim 1: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
-
-esim 2: Testataan kosteushälytyksen toiminta
+Testataan kestääkö opinnäytetön lähetys alle 5 sekuntia.
 
 ### Testin tavoite
 
-esim 1: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
-
-esim2: Tarkistetaan, että järjestelmään voidaa asettaa hälytysraja kosteudelle ja että ko hälytysrajan ylittyessä hälytys lähetetään ennalta määriteltyyn numeroon.
+Tavoitteena saada lähetettyä 10 MB:n opinnäytetyö 5 sekunnissa järjestelmään JAMKin verkossa.
 
 ### Linkit
 
