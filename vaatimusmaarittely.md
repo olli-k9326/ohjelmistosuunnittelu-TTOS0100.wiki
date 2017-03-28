@@ -231,13 +231,13 @@ Läppäri.
 
 ### Testattavuus
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| Testitapaus| Linkki | Muuta |
+|:-:|:-:|:-:|
+| Vaatimus 1 | Vaatimus 1 | Kuka vastaa | 
+| Vaatimus 2 | Vaatimus 2 | Kuka vastaa | 
+| Vaatimus 3 | Vaatimus 3 | Kuka vastaa | 
+| Vaatimus 4 | Vaatimus 4 | Kuka vastaa | 
+| Vaatimus 5 | Vaatimus 5 | Kuka vastaa | 
 
 
 
