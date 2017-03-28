@@ -239,17 +239,7 @@ Läppäri.
 | Testataan miten järjestelmä kestää useita samanaikaisia käyttäjiä | [Testitapaus 4](Testitapaus-4) | | 
 | Testataan kuinka helppoa opinnäytearvointityökalusovellusta on käyttää. | [Testitapaus 5](Testitapaus-5) | | 
 
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-
 ### Dokumentit, standardit ja lähteet
-
 
 *Lähteet*
 
@@ -257,7 +247,5 @@ Läppäri.
 |:-:|:-:|:-:|:-:| 
 | Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 - | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
+
 
