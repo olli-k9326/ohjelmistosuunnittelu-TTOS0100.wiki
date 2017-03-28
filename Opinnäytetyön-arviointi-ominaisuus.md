@@ -30,7 +30,7 @@ Kun opinnäytetyö on hyväksytty arviointiin, se arvioidaan käytten opinnäyte
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 3](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/Testitapaus-3)  | | |
+| [Testitapaus 1](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/Testitapaus-1)  | | |
 
 
 ###  Aikataulu
