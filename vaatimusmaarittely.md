@@ -185,34 +185,34 @@ Läppäri.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Opinnäytetyön koko saa olla korkeintaan 10 MB| Yleinen | Olli Nikkonen | 
-| REQ002 | Opinnäytetyö tulee olla talletettuna pdf-formaatissa| Yleinen | Olli Nikkonen | 
-| REQ003 | Jos arviointilomaketta ei ole täytetty määräaikaan mennessä, siitä lähetetään nuhtelu sähköpostitse. | Yleinen | Olli Nikkonen |
-| REQ004 | Sovelluksen tulee olla helppokäyttöinen | Käytettävyys| Olli Nikkonen |
-| REQ005 | Arviointityökalun tulisi sisältää kattavat ohjeet palvelun käytöstä| Yleinen | Olli Nikkonen |
+| REQ0011 | Opinnäytetyön koko saa olla korkeintaan 10 MB| Yleinen | Olli Nikkonen | 
+| REQ0012 | Opinnäytetyö tulee olla talletettuna pdf-formaatissa| Yleinen | Olli Nikkonen | 
+| REQ0013 | Jos arviointilomaketta ei ole täytetty määräaikaan mennessä, siitä lähetetään nuhtelu sähköpostitse. | Yleinen | Olli Nikkonen |
+| REQ0014 | Sovelluksen tulee olla helppokäyttöinen | Käytettävyys| Olli Nikkonen |
+| REQ0015 | Arviointityökalun tulisi sisältää kattavat ohjeet palvelun käytöstä| Yleinen | Olli Nikkonen |
 
 ### Suorituskyky? (Performance)
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Ohjaajien arvonnan tulee kestää alle 2 sekuntia| Suorituskyky | Olli Nikkonen | 
-| REQ002 | Arvioinnin lähettämisen tulee kestää alle 5 sekuntia | Suorituskyky | Olli Nikkonen| 
+| REQ0016 | Ohjaajien arvonnan tulee kestää alle 2 sekuntia| Suorituskyky | Olli Nikkonen | 
+| REQ0017 | Arvioinnin lähettämisen tulee kestää alle 5 sekuntia | Suorituskyky | Olli Nikkonen| 
 
 ### Luotettavuus?
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Järjestelmän tulee toimia vakaasti ruuhkahuipussakin| Luotettavuus | Olli Nikkonen | 
+| REQ0018 | Järjestelmän tulee toimia vakaasti ruuhkahuipussakin| Luotettavuus | Olli Nikkonen | 
 
 ### Tietoturva?
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Sovelluksen tulee käyttää salattua yhteyttä | Tietoturva | Olli Nikkonen | 
-| REQ002 | Opinnäytetyön ja arviointilomakkeen URL:ssa oleva id-tunnisteen tulee olla vaikeasti arvattava| Tietoturva | Olli Nikkonen | 
+| REQ0019 | Sovelluksen tulee käyttää salattua yhteyttä | Tietoturva | Olli Nikkonen | 
+| REQ0020 | Opinnäytetyön ja arviointilomakkeen URL:ssa oleva id-tunnisteen tulee olla vaikeasti arvattava| Tietoturva | Olli Nikkonen | 
 
 
 ## Palvelu MockUp-prototyyppi
