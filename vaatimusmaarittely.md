@@ -233,11 +233,11 @@ Läppäri.
 
 | Testitapaus| Linkki | Muuta |
 |:-:|:-:|:-:|
-| Vaatimus 1 | [Vaatimus 1](Testitapaus-1) | | 
-| Vaatimus 2 | [Vaatimus 2](Testitapaus-2) | | 
-| Vaatimus 3 | [Vaatimus 3](Testitapaus-3) | | 
-| Vaatimus 4 | [Vaatimus 4](Testitapaus-4) | | 
-| Vaatimus 5 | [Vaatimus 5](Testitapaus-5) | | 
+| Testitapaus1 | [Testitapaus 1](Testitapaus-1) | | 
+| Testitapaus2 | [Testitapaus 2](Testitapaus-2) | | 
+| Testitapaus3 | [Testitapaus 3](Testitapaus-3) | | 
+| Testitapaus4 | [Testitapaus 4](Testitapaus-4) | | 
+| Testitapaus5 | [Testitapaus 5](Testitapaus-5) | | 
 
 
 
