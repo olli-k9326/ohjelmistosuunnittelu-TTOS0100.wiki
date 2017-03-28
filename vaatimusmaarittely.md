@@ -175,8 +175,8 @@ Läppäri.
 | REQ004 | Opinnäytentyön hyväksymisestä arviointiin tulee lähettää sähköpostiviestit ohjaajille, tilaajalle, vertaisopiskelijalle ja opinnäytetyötä tehneelle opiskeljalle | Yleinen | Olli Nikkonen | 
 | REQ005 | Opiskelijalla tulee olla valittuna vertaisarvioija ennen kuin opinnäytetyötä pyydetään arviointiin| Yleinen | Olli Nikkonen | 
 | REQ006 | Opiskelijan tulee saada Ohjaaja 1 palautetta koska vain halutessaan | Yleinen | Olli Nikkonen | 
-| REQ007 |  | Mikä osa-alue | Olli Nikkonen | 
-| REQ008 | Vaatimus | Mikä osa-alue | Olli Nikkonen | 
+| REQ007 | Jos kaksi opiskelijaa tekee opinnäytetyötä, sille tehdään kaiken kaikkiaan vain kuusi arviota | Yleinen | Olli Nikkonen | 
+| REQ008 | Opiskelija tai ohjaaja voi halutessaan ladata opinnäytetyön järjestelmästä | Mikä osa-alue | Olli Nikkonen | 
 | REQ009 | Vaatimus | Mikä osa-alue | Olli Nikkonen | 
 | REQ010 | Vaatimus | Mikä osa-alue | Olli Nikkonen | 
 
@@ -188,8 +188,8 @@ Läppäri.
 | REQ001 | Opinnäytetyön koko saa olla korkeintaan 10 MB| Yleinen | Olli Nikkonen | 
 | REQ002 | Opinnäytetyö tulee olla talletettuna pdf-formaatissa| Yleinen | Olli Nikkonen | 
 | REQ003 | Jos arviointilomaketta ei ole täytetty määräaikaan mennessä, siitä lähetetään nuhtelu sähköpostitse. | Yleinen | Olli Nikkonen |
-| REQ004 | Vaatimus? | Suorituskyky | Olli Nikkonen |
-| REQ005 | Vaatimus? | Suorituskyky | Olli Nikkonen |
+| REQ004 | Sovelluksen tulee olla helppokäyttöinen | Käytettävyys| Olli Nikkonen |
+| REQ005 | O | Yleinen | Olli Nikkonen |
 
 ### Suorituskyky? (Performance)
 
