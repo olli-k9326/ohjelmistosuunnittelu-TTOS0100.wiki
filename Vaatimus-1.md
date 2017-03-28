@@ -18,7 +18,7 @@ Tavoitteena saada lähetettyä opinnäytetyön arviointilomake 5 sekunnissa jär
 
 ### Linkit
 
-  * Vaatimus: [REG0017](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/vaatimusmaarittely#suorituskyky-performance) Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
+  * Vaatimus: [REG0017](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/wiki/vaatimusmaarittely#suorituskyky-performance) Arvioinnin lähettämisen tulee kestää alle 5 sekuntia  
   * Käyttötapaus: [Use Case 2](Use-Case-2)
   * Ominaisuus: [Opinnäytetyön arviointi ominaisuus](Opinnäytetyön-arviointi-ominaisuus)
 
