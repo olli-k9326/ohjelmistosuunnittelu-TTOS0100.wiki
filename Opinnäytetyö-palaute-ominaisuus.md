@@ -26,15 +26,6 @@ Matti Mallikas, opiskelija_
 
 * Ohjaajan tulee antaa palaute kahden viikon sisään, kun opiskelija on lähettänyt pyynnön
 
-### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-
-
-### Ominaisuuuteen liittyävät testitapaukset
-
-| Testi  | Testin lähde  | Kuka vastaa  |
-|:-: | :-:|:-:|
-|  |  |  |
 
 
 ###  Aikataulu
