@@ -230,6 +230,8 @@ Läppäri.
 
 [MockUp-prototyyppi](https://www.fluidui.com/editor/live/livePreview/cF9hZWlFbU1LMnJJbGNtUE9zME9uVFFBeUQ2OUd3dE5xUg==)
 
+![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/MockUP.PNG)
+
 ## Tärkeimmät tunnistetut ominaisuudet (Features) <a name="ominaisuudet"></a>
 
 | Ominaisuus | Prioriteetti | Muuta |
