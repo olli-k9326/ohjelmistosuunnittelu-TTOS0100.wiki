@@ -53,7 +53,7 @@ Keksi näitä lisää!
 
 * Matti Mallikas
 * Tieto- ja viestintä tekniikan opiskelija 
-* Opiskelee neljättä vuotta tieto- ja viestintätekniikkaa ja on aloittamassa opinnäytetyön tekemisen. On ollut aikaisemmin yrityksessä työharjoittelussa ja keksinyt yhdessä työnantajan kanssa sopivan harjoitustyön aiheen. Harrastaa vapaa-ajallaan peli-ohjelmointia ja muuta.
+* Opiskelee neljättä vuotta tieto- ja viestintätekniikkaa ja on aloittamassa opinnäytetyön tekemisen. On ollut aikaisemmin yrityksessä työharjoittelussa ja keksinyt yhdessä työnantajan kanssa sopivan harjoitustyön aiheen. Harrastaa vapaa-ajallaan peliohjelmointia ja 3D-mallinnusta.
 
 Arvo: Ura, kehitys
 
