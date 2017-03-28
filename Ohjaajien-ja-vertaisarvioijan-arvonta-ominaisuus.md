@@ -23,7 +23,7 @@ Koulutuspäälliköllä voi olla toisinaan todella tukkoinen kalenteri ja aika e
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä voi poistua arvonnasta tallettamasta arvonnan tuloksia.
+* Käyttäjä voi poistua arvonnasta tallettamatta arvonnan tuloksia.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
