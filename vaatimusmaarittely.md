@@ -169,7 +169,7 @@ Läppäri.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Käyttäjä voi poistua ohjaajien arvonnasta tallettamasta arvonnan tuloksia.| Käytettävyys | Olli Nikkonen | 
+| REQ001 | Käyttäjä voi poistua ohjaajien arvonnasta tallettamatta arvonnan tuloksia.| Käytettävyys | Olli Nikkonen | 
 | REQ002 | Ohjaajan tulee antaa palaute opinnäytetyöstä kahden viikon sisään, kun opiskelija on lähettänyt pyynnön | Yleinen | Olli Nikkonen | 
 | REQ003 | Opinnäytetyön arviointilomake tulee täyttää kahden viikon sisään sen luomisesta. | Yleinen | Olli Nikkonen | 
 | REQ004 | Opinnäytentyön hyväksymisestä arviointiin tulee lähettää sähköpostiviestit ohjaajille, tilaajalle, vertaisopiskelijalle ja opinnäytetyötä tehneelle opiskeljalle | Yleinen | Olli Nikkonen | 
