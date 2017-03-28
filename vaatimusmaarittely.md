@@ -233,11 +233,11 @@ Läppäri.
 
 | Testitapaus| Linkki | Muuta |
 |:-:|:-:|:-:|
-| Vaatimus 1 | Vaatimus 1 | Kuka vastaa | 
-| Vaatimus 2 | Vaatimus 2 | Kuka vastaa | 
-| Vaatimus 3 | Vaatimus 3 | Kuka vastaa | 
-| Vaatimus 4 | Vaatimus 4 | Kuka vastaa | 
-| Vaatimus 5 | Vaatimus 5 | Kuka vastaa | 
+| Vaatimus 1 | [Vaatimus 1](Vaatimus-1) | | 
+| Vaatimus 2 | [Vaatimus 2](Vaatimus-2) | | 
+| Vaatimus 3 | [Vaatimus 3](Vaatimus-3) | | 
+| Vaatimus 4 | [Vaatimus 4](Vaatimus-4) | | 
+| Vaatimus 5 | [Vaatimus 5](Vaatimus-5) | | 
 
 
 
