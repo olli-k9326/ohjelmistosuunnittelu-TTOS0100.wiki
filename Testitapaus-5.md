@@ -46,14 +46,14 @@ PASS
 | Ryhmä | Onnistuneet käyttäjäkokemukset kpl | 
 | -------- | ---- |
 | Koulutusvastaava | > 1 |
-| Opettaja | > 11 sek |
-| Opiskelija | > 11 sek |
+| Opettaja | > 11 |
+| Opiskelija | > 11 |
 
 FAIL 
 
 | Ryhmä | Onnistuneet käyttäjäkokemukset kpl | 
 | -------- | ---- |
 | Koulutusvastaava | < 2 |
-| Opettaja | < 12 sek |
-| Opiskelija | < 12 sek |
+| Opettaja | < 12 |
+| Opiskelija | < 12 |
 
