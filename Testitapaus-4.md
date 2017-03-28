@@ -45,6 +45,7 @@ Järjestelmä toimii normaalisti ilman erityisiä viiveitä.
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS
+
 | Toiminto | Aika |
 | -------- | ---- |
 | opinnäytetyöarvion lähetys | < 5 sek |
@@ -52,6 +53,7 @@ PASS
 | Uloskirjautuminen | < 5 sek |
 
 FAIL 
+
 | Toiminto | Aika |
 | -------- | ---- |
 | opinnäytetyöarvion lähetys | > 5 sek |
