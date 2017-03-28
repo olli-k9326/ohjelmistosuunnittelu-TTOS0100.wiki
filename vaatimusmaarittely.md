@@ -27,11 +27,11 @@ Työkalu opinnäytteiden sujuvaan sähköiseen arvointiin.
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Karo
+Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
-
+Olli Nikkonen, JAMK, ICT-alan opiskelija
 
 ## Asiakastarina
 
@@ -172,22 +172,22 @@ Läppäri.
 | REQ001 | Käyttäjä voi poistua ohjaajien arvonnasta tallettamasta arvonnan tuloksia.| Käytettävyys | Olli Nikkonen | 
 | REQ002 | Ohjaajan tulee antaa palaute opinnäytetyöstä kahden viikon sisään, kun opiskelija on lähettänyt pyynnön | Yleinen | Olli Nikkonen | 
 | REQ003 | Opinnäytetyön arviointilomake tulee täyttää kahden viikon sisään sen luomisesta. | Yleinen | Olli Nikkonen | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
-| REQ006 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
-| REQ007 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
-| REQ008 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
-| REQ009 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
-| REQ010 | Vaatimus? | Mikä osa-alue | Olli Nikkonen | 
+| REQ004 | Opinnäytentyön hyväksymisestä arviointiin tulee lähettää sähköpostiviestit ohjaajille, tilaajalle, vertaisopiskelijalle ja opinnäytetyötä tehneelle opiskeljalle | Yleinen | Olli Nikkonen | 
+| REQ005 | Opiskelijalla tulee olla valittuna vertaisarvioija ennen kuin opinnäytetyötä pyydetään arviointiin| Yleinen | Olli Nikkonen | 
+| REQ006 | Opiskelijan tulee saada Ohjaaja 1 palautetta koska vain halutessaan | Yleinen | Olli Nikkonen | 
+| REQ007 |  | Mikä osa-alue | Olli Nikkonen | 
+| REQ008 | Vaatimus | Mikä osa-alue | Olli Nikkonen | 
+| REQ009 | Vaatimus | Mikä osa-alue | Olli Nikkonen | 
+| REQ010 | Vaatimus | Mikä osa-alue | Olli Nikkonen | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Suorituskyky | Olli Nikkonen | 
-| REQ002 | Vaatimus? | Suorituskyky | Olli Nikkonen | 
-| REQ003 | Vaatimus? | Suorituskyky | Olli Nikkonen |
+| REQ001 | Opinnäytetyön koko saa olla korkeintaan 10 MB| Yleinen | Olli Nikkonen | 
+| REQ002 | Opinnäytetyö tulee olla talletettuna pdf-formaatissa| Yleinen | Olli Nikkonen | 
+| REQ003 | Jos arviointilomaketta ei ole täytetty määräaikaan mennessä, siitä lähetetään nuhtelu sähköpostitse. | Yleinen | Olli Nikkonen |
 | REQ004 | Vaatimus? | Suorituskyky | Olli Nikkonen |
 | REQ005 | Vaatimus? | Suorituskyky | Olli Nikkonen |
 
@@ -211,8 +211,8 @@ Läppäri.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00x | Sovelluksen tulee käyttää salattua yhteyttä | Tietoturva | Olli Nikkonen | 
+| REQ00x | Opinnäytetyön ja arviointilomakkeen URL:ssa oleva id-tunnisteen tulee olla vaikeasti arvattava| Tietoturva | Olli Nikkonen | 
 
 
 ## Palvelu MockUp-prototyyppi
