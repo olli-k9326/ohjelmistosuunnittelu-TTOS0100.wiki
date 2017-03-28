@@ -233,7 +233,7 @@ Läppäri.
 
 | Testitapaus| Linkki | Muuta |
 |:-:|:-:|:-:|
-| Vaatimus 1 | [Vaatimus 1](Vaatimus-1) | | 
+| Vaatimus 1 | [Vaatimus 1](Testitapaus-1) | | 
 | Vaatimus 2 | [Vaatimus 2](Vaatimus-2) | | 
 | Vaatimus 3 | [Vaatimus 3](Vaatimus-3) | | 
 | Vaatimus 4 | [Vaatimus 4](Vaatimus-4) | | 
