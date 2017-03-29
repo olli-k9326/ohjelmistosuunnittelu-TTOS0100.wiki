@@ -1,1 +1,0 @@
-![](https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/asiakaspolku.png)
