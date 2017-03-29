@@ -12,7 +12,7 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Slack k9326 / Github = olli-k9326 
+* Slack: k9326 / Github: olli-k9326 
 * Versionumero 0.5
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
