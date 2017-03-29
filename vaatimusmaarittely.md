@@ -53,7 +53,7 @@ Keksi näitä lisää!
 * Tieto- ja viestintä tekniikan opiskelija 
 * Opiskelee neljättä vuotta tieto- ja viestintätekniikkaa ja on aloittamassa opinnäytetyön tekemisen. On ollut aikaisemmin yrityksessä työharjoittelussa ja keksinyt yhdessä työnantajan kanssa sopivan harjoitustyön aiheen. Harrastaa vapaa-ajallaan peliohjelmointia ja 3D-mallinnusta.
 
-Arvo: Ura, kehitys
+Arvot: Ura, kehitys
 
 ### Ryhmä/segmentti:
 
@@ -73,7 +73,7 @@ Keksi näitä lisää!
 * Logistiikka alan opiskelija 
 * Opiskelee 5 vuotta ammattikorkeakoulussa ja on saanut kurssit niukin naukin läpi. On paljon toimintaa opiskeluelämän ulkopuolella, lapset ja kiinnostavaa harrastustoimintaa. 
 
-Arvo: Vapaa-aika, ystävät, perhe
+Arvot: Vapaa-aika, ystävät, perhe
 
 ### Ryhmä/segmentti:
 
@@ -92,7 +92,7 @@ Perusläppäri.
 * Työskentelee ammattikorkeakoulussa IT-alan opettajana. Ohjaajaa ei voisi vähempää kiinnostaa oppilaan ohjaus, 
 mutta on saanut roolin hoitaakseen, koska nakki napsahti.
 
-Arvo: Työnteko, sivistys
+Arvot: Työnteko, sivistys
 
 ### Ryhmä/segmentti:
 
@@ -110,7 +110,7 @@ Perusläppäri.
 * Opinnäytetyön ohjaaja 
 * Työskentelee ammattikorkeakoulussa matematiikan opettajana. On todella kiinnostunut oppilaiden ohjauksesta, erityisesti pienimuotoinen vinoilu virheistä on hänelle lempipuuhaa.
 
-Arvo: Sivistys, perhe
+Arvot: Sivistys, perhe
 
 ### Ryhmä/segmentti:
 
@@ -126,7 +126,7 @@ Perusläppäri.
 
 * Ossi Työmies
 * Opinnäytetyön tilaaja 
-* Toimii aloittelevan Daisy-pelitalon toimitusjohtajana. On itsekin käynyt JAMK:ssa aikoinaan suorittamassa insinöörin tutkinnon.
+* Toimii aloittelevan PugBear-pelitalon toimitusjohtajana. On käynyt JAMK:ssa aikoinaan suorittamassa insinöörin tutkinnon.
 
 Arvot: Ura, kehitys, raha
 
