@@ -1,7 +1,4 @@
-TTOS0100 Kurssin harjoitustyö HT0
-
-Tämä on harjoitustyön etusivu
-
+TTOS0100 Kurssin harjoitustyö 
 
 
 # Opinnäytetearviointijärjestelmän vaatimusmäärittely
