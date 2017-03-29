@@ -121,7 +121,7 @@ Perusläppäri.
 
 <img src="https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/hypermodern-avatar-final-800px.png" width="200"/>
 
-* Ossi Työmies
+* Pasi Kopunen
 * Opinnäytetyön tilaaja 
 * Toimii aloittelevan PugBear-pelitalon toimitusjohtajana. On käynyt JAMK:ssa aikoinaan suorittamassa insinöörin tutkinnon.
 
