@@ -45,7 +45,6 @@ Tavoitteena poistaa nykyisessä prosessissa tarvittavat paperit.
 
 # Profiili 1
 
-Keksi näitä lisää!
 
 <img src="https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/rejon-Rejon-s-Head-800px.png" width="250"/>
 
@@ -64,8 +63,6 @@ opiskelija
 Kotona tehokas pöytäkone, kannettava kolme näyttöä eli kaikki olennaiset.
 
 # Profiili 2
-
-Keksi näitä lisää!
 
 <img src="https://github.com/olli-k9326/ohjelmistosuunnittelu-TTOS0100/blob/master/1462057875-800px.png" width="400"/>
 
